@@ -1,0 +1,17 @@
+# Streamlit Secrets (Turso 접속 정보 보호)
+.streamlit/secrets.toml
+
+# 환경변수 파일
+.env
+.env.*
+
+# 가상환경
+.venv/
+venv/
+
+# Python 캐시 및 임시 파일
+__pycache__/
+*.py[cod]
+*$py.class
+*.db
+*.sqlite3
